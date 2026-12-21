@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.welltrainer/personal-trainer",
+  "description": "Alunos, treino, dieta, agenda, mensagens e cobrança do personal trainer no ChatGPT e no Claude.",
+  "title": "Welltrainer",
+  "version": "1.0.0",
+  "websiteUrl": "https://welltrainer.com.br/blog/mcp-para-personal-trainer/",
+  "icons": [
+    {
+      "src": "https://app.welltrainer.com.br/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.welltrainer.com.br/mcp"
+    }
+  ]
+}
