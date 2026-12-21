@@ -3,7 +3,7 @@
   "name": "br.com.welltrainer/personal-trainer",
   "description": "Alunos, treino, dieta, agenda, mensagens e cobrança do personal trainer no ChatGPT e no Claude.",
   "title": "Welltrainer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://welltrainer.com.br/blog/mcp-para-personal-trainer/",
   "icons": [
     {
@@ -19,5 +19,9 @@
       "type": "streamable-http",
       "url": "https://api.welltrainer.com.br/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/welltrainer/mcp-server",
+    "source": "github"
+  }
 }
