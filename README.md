@@ -149,6 +149,13 @@ O Conectar com IA faz parte do plano **Escala**: R$ 97 por mês ou R$ 970 por an
 - [Documentação pública das ferramentas](https://api.welltrainer.com.br/mcp/docs) ([em JSON](https://api.welltrainer.com.br/mcp/docs.json))
 - Suporte: contato@welltrainer.com.br
 
+## Onde o servidor está listado
+
+- [Registro oficial do MCP](https://registry.modelcontextprotocol.io/v0.1/servers?search=br.com.welltrainer), como `br.com.welltrainer/personal-trainer`
+- [Glama](https://glama.ai/mcp/connectors/br.com.welltrainer/personal-trainer), com a posse verificada e o teste de funcionamento do dia
+- [LobeHub](https://lobehub.com/mcp/welltrainer-mcp-server)
+- [mcpservers.org](https://mcpservers.org/servers/welltrainer-com-br-blog-mcp-para-personal-trainer)
+
 ## Sobre este repositório
 
 Aqui estão a documentação e o manifesto público do servidor ([server.json](server.json), o mesmo publicado no registro oficial do MCP). O servidor é hospedado e mantido pela Welltrainer Tecnologia LTDA e não é de código aberto. O conteúdo deste repositório está sob a licença MIT.

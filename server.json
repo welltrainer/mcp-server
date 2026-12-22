@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "br.com.welltrainer/personal-trainer",
   "description": "App de personal trainer no ChatGPT e no Claude: treino, dieta e cobrança. Plano Escala, R$ 97/mês.",
-  "title": "Welltrainer",
-  "version": "1.0.2",
+  "title": "Welltrainer: app para personal trainer",
+  "version": "1.0.3",
   "websiteUrl": "https://welltrainer.com.br/blog/mcp-para-personal-trainer/",
   "icons": [
     {
