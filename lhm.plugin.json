@@ -2,7 +2,7 @@
   "author": "Welltrainer",
   "authorUrl": "https://welltrainer.com.br",
   "cloudEndpoint": "https://api.welltrainer.com.br/mcp",
-  "description": "Official MCP server of Welltrainer, the personal trainer app from Brazil: connects ChatGPT, Claude, Codex, Meta's Muse and any MCP client to the trainer's clients, workouts, running, body assessments, nutrition, calendar, classes, messages and billing. 687 tools (260 read-only, 427 that make changes); sensitive actions wait for the trainer's approval in the app. Sign in with the Welltrainer account (OAuth 2.1). Escala plan.",
+  "description": "Official MCP server of Welltrainer, the personal trainer app from Brazil: connects ChatGPT, Claude, Codex, Meta's Muse and any MCP client to the trainer's clients, workouts, running, body assessments, nutrition, calendar, classes, messages and billing. More than 690 tools; sensitive actions, such as charges, wait for the trainer's approval in the app. Sign in with the Welltrainer account (OAuth 2.1). Included in the Escala plan: R$ 97 per month, unlimited clients.",
   "homepage": "https://welltrainer.com.br/blog/mcp-para-personal-trainer/",
   "icon": "https://app.welltrainer.com.br/icon-512x512.png",
   "identifier": "welltrainer-mcp-server",

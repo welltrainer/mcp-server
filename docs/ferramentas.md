@@ -1,8 +1,8 @@
 # Ferramentas do servidor MCP da Welltrainer
 
-Lista gerada da documentação pública (https://api.welltrainer.com.br/mcp/docs.json) em 21/12/2026: 687 ferramentas em 26 áreas, 260 que só consultam e 427 que alteram. A lista do servidor é a fonte: ferramenta nova aparece lá primeiro.
+Lista gerada da documentação pública (https://api.welltrainer.com.br/mcp/docs.json) em 22/12/2026: 694 ferramentas em 26 áreas, 262 que só consultam e 432 que alteram. A lista do servidor é a fonte: ferramenta nova aparece lá primeiro.
 
-*Tool list generated from the public documentation on 2026-12-21. Tool names and descriptions are in Portuguese (Brazil).*
+*Tool list generated from the public documentation on 2026-12-22. Tool names and descriptions are in Portuguese (Brazil).*
 
 ## Portas do endereço padrão
 
@@ -19,9 +19,9 @@ No `https://api.welltrainer.com.br/mcp`, as ferramentas mais usadas aparecem dir
 | Área | Ferramentas |
 |---|---|
 | Treinos (Workouts) | 63 |
-| Financeiro (Billing) | 62 |
+| Financeiro (Billing) | 63 |
 | Alunos (Clients) | 50 |
-| Avaliações (Assessments) | 44 |
+| Avaliações (Assessments) | 45 |
 | Corrida (Running) | 43 |
 | Dieta (Nutrition) | 40 |
 | Produtos (Products) | 37 |
@@ -37,9 +37,9 @@ No `https://api.welltrainer.com.br/mcp`, as ferramentas mais usadas aparecem dir
 | Conta (Account) | 18 |
 | Leads (Leads) | 17 |
 | Arquivos (Files) | 17 |
+| Agenda (Calendar) | 16 |
 | Anotações (Notes) | 16 |
 | Agentes (Agents) | 14 |
-| Agenda (Calendar) | 11 |
 | Métricas (Metrics) | 11 |
 | Automações (Automations) | 7 |
 | Avisos (Announcements) | 6 |
@@ -119,6 +119,7 @@ No `https://api.welltrainer.com.br/mcp`, as ferramentas mais usadas aparecem dir
 |---|---|---|---|
 | `acesso_a_vencer_listar` | Ver quem está com o acesso vencendo | consulta |  |
 | `bloqueio_inadimplencia_definir` | Bloqueio por atraso de um aluno e a carência dele | altera |  |
+| `cartao_automatico_parar` | Parar o cartão automático de um aluno | altera (sensível) | pede o ok no app |
 | `carteira_ver` | Ver saldo e extrato da carteira | consulta |  |
 | `categorias_que_nao_cobra_definir` | Escolher as categorias que não são cobradas | altera |  |
 | `cobranca_cancelar` | Parar de cobrar um aluno (tirar do plano) | altera (sensível) | pede o ok no app |
@@ -258,6 +259,7 @@ No `https://api.welltrainer.com.br/mcp`, as ferramentas mais usadas aparecem dir
 | `avaliacao_foto_analise_salvar` | Salvar a análise postural de uma foto da avaliação | altera |  |
 | `avaliacao_foto_analise_sugestoes` | Nível do desvio e o que trabalhar na postura | altera |  |
 | `avaliacao_foto_excluir` | Apagar uma foto da avaliação | altera (sensível) |  |
+| `avaliacao_foto_renomear` | Mudar o nome de uma outra foto da avaliação | altera |  |
 | `avaliacao_foto_usar_ja_enviada` | Usar na avaliação uma foto que o aluno já mandou | altera |  |
 | `avaliacao_link_publico_desativar` | Desativar o link da avaliação | altera (sensível) |  |
 | `avaliacao_link_publico_gerar` | Gerar link da avaliação para o aluno | altera (sensível) | pede o ok no app |
@@ -758,6 +760,27 @@ No `https://api.welltrainer.com.br/mcp`, as ferramentas mais usadas aparecem dir
 | `arquivo_videos_listar` | Listar os vídeos e as imagens do drive | consulta |  |
 | `arquivos_mover` | Mover arquivos e pastas | altera |  |
 
+## Agenda (Calendar)
+
+| Ferramenta | O que faz | Tipo | Aprovação |
+|---|---|---|---|
+| `agenda_fechada_listar` | Ver os dias em que a agenda está fechada | consulta |  |
+| `agenda_fechada_mudar` | Mudar os dias da agenda fechada | altera (sensível) | pede o ok no app |
+| `agenda_fechada_previa` | Ver o que acontece se fechar a agenda | consulta |  |
+| `agenda_fechar` | Fechar a agenda de um dia até outro | altera (sensível) | pede o ok no app |
+| `agenda_horarios_de_atendimento_salvar` | Mudar os horários de atendimento | altera (sensível) | pede o ok no app conforme o pedido |
+| `agenda_horarios_de_atendimento_ver` | Ver os horários de atendimento | consulta |  |
+| `agenda_listar_automaticos` | Ver aulas, cobranças e aniversários da agenda | consulta |  |
+| `agenda_reabrir` | Reabrir a agenda | altera (sensível) | pede o ok no app |
+| `aluno_faltas_e_reposicoes` | Ver as faltas e as reposições de um aluno | consulta |  |
+| `compromisso_buscar` | Ver um compromisso | consulta |  |
+| `compromisso_criar` | Marcar compromisso na agenda | altera (sensível) |  |
+| `compromisso_editar` | Mudar compromisso da agenda | altera (sensível) |  |
+| `compromisso_excluir` | Excluir compromisso da agenda | altera (sensível) |  |
+| `compromisso_excluir_dia` | Excluir só um dia de um compromisso que se repete | altera (sensível) |  |
+| `compromisso_listar` | Ver os compromissos da agenda | consulta |  |
+| `compromisso_marcar_como_foi` | Marcar como foi um dia de compromisso com aluno | altera |  |
+
 ## Anotações (Notes)
 
 | Ferramenta | O que faz | Tipo | Aprovação |
@@ -797,22 +820,6 @@ No `https://api.welltrainer.com.br/mcp`, as ferramentas mais usadas aparecem dir
 | `agente_no_chat_mudar` | Ligar ou ajustar o agente que responde no chat | altera (sensível) | pede o ok no app conforme o pedido |
 | `agente_no_chat_ver` | Ver o agente que responde os alunos no chat | consulta |  |
 | `agentes_conversas_listar` | Conversas recentes com os agentes | consulta |  |
-
-## Agenda (Calendar)
-
-| Ferramenta | O que faz | Tipo | Aprovação |
-|---|---|---|---|
-| `agenda_horarios_de_atendimento_salvar` | Mudar os horários de atendimento | altera (sensível) | pede o ok no app conforme o pedido |
-| `agenda_horarios_de_atendimento_ver` | Ver os horários de atendimento | consulta |  |
-| `agenda_listar_automaticos` | Ver aulas, cobranças e aniversários da agenda | consulta |  |
-| `aluno_faltas_e_reposicoes` | Ver as faltas e as reposições de um aluno | consulta |  |
-| `compromisso_buscar` | Ver um compromisso | consulta |  |
-| `compromisso_criar` | Marcar compromisso na agenda | altera (sensível) |  |
-| `compromisso_editar` | Mudar compromisso da agenda | altera (sensível) |  |
-| `compromisso_excluir` | Excluir compromisso da agenda | altera (sensível) |  |
-| `compromisso_excluir_dia` | Excluir só um dia de um compromisso que se repete | altera (sensível) |  |
-| `compromisso_listar` | Ver os compromissos da agenda | consulta |  |
-| `compromisso_marcar_como_foi` | Marcar como foi um dia de compromisso com aluno | altera |  |
 
 ## Métricas (Metrics)
 

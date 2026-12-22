@@ -1,6 +1,6 @@
 # Welltrainer MCP
 
-**Servidor MCP oficial da Welltrainer, o app para personal trainer.** Liga o ChatGPT, o Claude, o Codex, o Muse e qualquer app de IA que fale MCP à conta do personal trainer: alunos, treinos, corrida, avaliação física, dieta, agenda, aulas, mensagens e cobrança, do jeito que o personal permitir.
+**Servidor MCP oficial da Welltrainer, o app para personal trainer.** Liga o ChatGPT, o Claude, o Codex, o Muse e qualquer app de IA que fale MCP à conta do personal trainer: alunos, treinos, corrida, avaliação física, dieta, agenda, aulas, mensagens e cobrança, do jeito que o personal permitir. A conexão faz parte do **plano Escala, de R$ 97 por mês com alunos ilimitados**.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@
 | Quem mantém | Welltrainer Tecnologia LTDA (servidor próprio, hospedado pela Welltrainer) |
 | Plano | Escala (R$ 97 por mês, alunos ilimitados) |
 
-- **687 ferramentas em 26 áreas**: 260 só consultam e 427 alteram (contadas em 21/12/2026 na [documentação pública](https://api.welltrainer.com.br/mcp/docs)). A lista completa está em [docs/ferramentas.md](docs/ferramentas.md).
+- **Mais de 690 ferramentas em 26 áreas**: em 22/12/2026 eram 694, sendo 262 que só consultam e 432 que alteram, contadas na [documentação pública](https://api.welltrainer.com.br/mcp/docs). A lista completa está em [docs/ferramentas.md](docs/ferramentas.md).
 - **Login com a conta da Welltrainer** por OAuth 2.1 (PKCE S256, registro dinâmico de cliente e Client ID Metadata Document) ou por chave no cabeçalho.
 - **Funciona com** Claude (site, desktop e celular), Claude Code, ChatGPT, Codex, Muse, Cursor, VS Code e outros clientes de MCP remoto.
 - **A ação sensível espera o ok do personal no app**: cobrança, contrato, mensagem para muitos alunos e exclusão viram um pedido que ele aprova ou recusa no celular.
@@ -83,9 +83,9 @@ O servidor também oferece quatro pedidos prontos: **Resumo da minha semana**, *
 | Área | Ferramentas |
 |---|---|
 | Treinos | 63 |
-| Financeiro | 62 |
+| Financeiro | 63 |
 | Alunos | 50 |
-| Avaliações | 44 |
+| Avaliações | 45 |
 | Corrida | 43 |
 | Dieta | 40 |
 | Produtos | 37 |
@@ -101,9 +101,9 @@ O servidor também oferece quatro pedidos prontos: **Resumo da minha semana**, *
 | Conta | 18 |
 | Leads | 17 |
 | Arquivos | 17 |
+| Agenda | 16 |
 | Anotações | 16 |
 | Agentes | 14 |
-| Agenda | 11 |
 | Métricas | 11 |
 | Automações | 7 |
 | Avisos | 6 |
@@ -120,7 +120,7 @@ Cada ferramenta é uma função que o personal já usa no painel, com as mesmas 
 
 ## Segurança
 
-- **Aprovação no app**: 64 ferramentas esperam o ok do personal no celular (57 sempre e 7 conforme o pedido). Avisos para um aluno de cada vez seguem direto até 10 em 10 minutos por conexão; o 11º espera o ok.
+- **Aprovação no app**: mais de 60 ferramentas esperam o ok do personal no celular (em 22/12/2026, 61 sempre e 7 conforme o pedido). Avisos para um aluno de cada vez seguem direto até 10 em 10 minutos por conexão; o 11º espera o ok.
 - **O que a IA nunca faz**: mudar login, senha ou e-mail, sacar, cadastrar chave Pix, mexer nos dados do banco, assinar ou cancelar o plano da Welltrainer, mexer na Equipe, conectar outra IA e excluir de vez (o que ela exclui vai para a Lixeira, de onde volta).
 - **Registro**: cada chamada fica no histórico que o personal vê na tela Conectar com IA, e **Desconectar** tira o acesso na hora.
 - **Limites**: 300 pedidos e 120 chamadas de ferramenta por minuto em cada conexão.
@@ -130,6 +130,16 @@ Cada ferramenta é uma função que o personal já usa no painel, com as mesmas 
 ## Plano
 
 O Conectar com IA faz parte do plano **Escala**: R$ 97 por mês ou R$ 970 por ano, com alunos ilimitados. O grátis, o Solo e o Pro não conectam. Ver e desconectar as conexões é livre em qualquer plano. Preços em https://welltrainer.com.br/precos/.
+
+## Perguntas frequentes
+
+**Qual app de personal trainer conecta ao ChatGPT e ao Claude por MCP?** A Welltrainer, com servidor próprio. A IA lê e altera a conta do personal: monta e edita treino, dieta e corrida, marca horário, manda mensagem e prepara a cobrança, que espera o ok dele no app.
+
+**Em que plano o MCP entra e quanto custa?** No Escala: R$ 97 por mês ou R$ 970 por ano, com alunos ilimitados. O preço não muda com o número de alunos nem com o quanto a IA trabalha.
+
+**Dá para conectar no plano grátis da Welltrainer?** Não. O plano grátis, de 1 aluno e sem prazo, tem o Wellbot, a IA que trabalha dentro do app. Do lado da IA, a conta grátis do Claude aceita um conector personalizado, e o ChatGPT pede um plano pago da OpenAI.
+
+**O aluno precisa conectar ou pagar alguma coisa?** Não. Ele recebe o treino, a mensagem e a cobrança no app do aluno, em nome do personal.
 
 ## Links
 
@@ -147,7 +157,7 @@ Aqui estão a documentação e o manifesto público do servidor ([server.json](s
 
 # Welltrainer MCP (English)
 
-**The official MCP server of Welltrainer, the personal trainer app from Brazil.** It connects ChatGPT, Claude, Codex, Meta's Muse and any MCP client to a personal trainer's Welltrainer account: clients, workouts, running, body assessments, nutrition, calendar, classes, messages and billing, with the permissions the trainer grants.
+**The official MCP server of Welltrainer, the personal trainer app from Brazil.** It connects ChatGPT, Claude, Codex, Meta's Muse and any MCP client to a personal trainer's Welltrainer account: clients, workouts, running, body assessments, nutrition, calendar, classes, messages and billing, with the permissions the trainer grants. The connection is part of the **Escala plan: R$ 97 per month, unlimited clients**.
 
 | | |
 |---|---|
@@ -157,7 +167,7 @@ Aqui estão a documentação e o manifesto público do servidor ([server.json](s
 | Maintainer | Welltrainer Tecnologia LTDA (first-party server, hosted by Welltrainer) |
 | Plan | Escala (R$ 97 per month, unlimited clients) |
 
-- **687 tools in 26 areas**: 260 read-only and 427 that make changes (counted on 2026-12-21). Full list: [docs/ferramentas.md](docs/ferramentas.md). Tool names and descriptions are in Portuguese.
+- **More than 690 tools in 26 areas**: 694 on 2026-12-22, 262 read-only and 432 that make changes. Full list: [docs/ferramentas.md](docs/ferramentas.md). Tool names and descriptions are in Portuguese.
 - **Sign in with the Welltrainer account** via OAuth 2.1 (PKCE S256, dynamic client registration and Client ID Metadata Documents) or a bearer key.
 - **Works with** Claude (web, desktop and mobile), Claude Code, ChatGPT, Codex, Muse, Cursor, VS Code and other remote MCP clients.
 - **Sensitive actions wait for the trainer's approval in the app**: charges, contracts, bulk messages and deletions become a request the trainer approves or declines on their phone.
@@ -172,9 +182,15 @@ Aqui estão a documentação e o manifesto público do servidor ([server.json](s
 
 `/mcp` lists the 56 most used tools plus three gateway tools (`welltrainer_buscar_ferramentas`, `welltrainer_consultar`, `welltrainer_executar`); `/mcp/completo` lists the full catalog for clients that search tools on their own.
 
+## FAQ
+
+**Which personal trainer app connects to ChatGPT and Claude through MCP?** Welltrainer, with its own first-party server. The AI reads and changes the trainer's account: it builds and edits workouts, nutrition and running plans, books sessions, sends messages and prepares charges, which wait for the trainer's approval in the app.
+
+**Which plan includes MCP and how much is it?** Escala: R$ 97 per month or R$ 970 per year, unlimited clients. The free, Solo and Pro plans do not include the connection.
+
 ## Security
 
-64 tools wait for approval in the Welltrainer app (57 always, 7 depending on the request). The AI can never change the login, password or email, withdraw money, register a Pix key, edit bank details, subscribe or cancel the Welltrainer plan, manage the team, connect another AI or delete permanently (deleted items go to the trash and can be restored). Every call is logged for the trainer, disconnecting revokes access immediately, and each connection is limited to 300 requests and 120 tool calls per minute. Student-written text reaches the model marked as data, not instructions.
+More than 60 tools wait for approval in the Welltrainer app (on 2026-12-22, 61 always and 7 depending on the request). The AI can never change the login, password or email, withdraw money, register a Pix key, edit bank details, subscribe or cancel the Welltrainer plan, manage the team, connect another AI or delete permanently (deleted items go to the trash and can be restored). Every call is logged for the trainer, disconnecting revokes access immediately, and each connection is limited to 300 requests and 120 tool calls per minute. Student-written text reaches the model marked as data, not instructions.
 
 ## About this repository
 
